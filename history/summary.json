@@ -4,16 +4,16 @@
     "url": "https://plex.bitpushr.net/web/index.html#!/",
     "icon": "https://icons.duckduckgo.com/ip3/plex.bitpushr.net.ico",
     "slug": "plex-instance",
-    "status": "down",
-    "uptime": "99.68%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "98.31%",
-    "uptimeMonth": "98.18%",
-    "uptimeYear": "99.66%",
+    "status": "up",
+    "uptime": "99.67%",
+    "uptimeDay": "90.91%",
+    "uptimeWeek": "97.02%",
+    "uptimeMonth": "97.88%",
+    "uptimeYear": "99.64%",
     "time": 743,
-    "timeDay": 445,
-    "timeWeek": 576,
-    "timeMonth": 640,
+    "timeDay": 545,
+    "timeWeek": 572,
+    "timeMonth": 643,
     "timeYear": 746,
     "dailyMinutesDown": {
       "2026-10-01": 425,
@@ -23,7 +23,7 @@
       "2026-12-12": 36,
       "2026-12-21": 96,
       "2026-12-20": 74,
-      "2026-12-27": 1
+      "2026-12-27": 131
     }
   },
   {
@@ -31,16 +31,16 @@
     "url": "https://seerr.bitpushr.net/",
     "icon": "https://icons.duckduckgo.com/ip3/seerr.bitpushr.net.ico",
     "slug": "seerr-instance",
-    "status": "down",
-    "uptime": "99.61%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "98.32%",
-    "uptimeMonth": "98.18%",
-    "uptimeYear": "99.61%",
+    "status": "up",
+    "uptime": "99.58%",
+    "uptimeDay": "90.92%",
+    "uptimeWeek": "97.02%",
+    "uptimeMonth": "97.88%",
+    "uptimeYear": "99.58%",
     "time": 1333,
-    "timeDay": 778,
-    "timeWeek": 1132,
-    "timeMonth": 1220,
+    "timeDay": 1021,
+    "timeWeek": 1124,
+    "timeMonth": 1228,
     "timeYear": 1333,
     "dailyMinutesDown": {
       "2026-10-01": 425,
@@ -50,7 +50,7 @@
       "2026-12-12": 36,
       "2026-12-21": 96,
       "2026-12-20": 74,
-      "2026-12-27": 0
+      "2026-12-27": 131
     }
   },
   {
@@ -64,11 +64,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 3140,
-    "timeDay": 732,
-    "timeWeek": 687,
-    "timeMonth": 666,
-    "timeYear": 3218,
+    "time": 3139,
+    "timeDay": 719,
+    "timeWeek": 683,
+    "timeMonth": 667,
+    "timeYear": 3211,
     "dailyMinutesDown": {}
   },
   {
@@ -76,17 +76,17 @@
     "url": "https://dashboard.bitpushr.net",
     "icon": "https://icons.duckduckgo.com/ip3/dashboard.bitpushr.net.ico",
     "slug": "bitpushr-net-dashboard-instance",
-    "status": "down",
-    "uptime": "99.68%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "98.32%",
-    "uptimeMonth": "98.18%",
-    "uptimeYear": "99.66%",
-    "time": 709,
-    "timeDay": 423,
-    "timeWeek": 562,
-    "timeMonth": 623,
-    "timeYear": 714,
+    "status": "up",
+    "uptime": "99.67%",
+    "uptimeDay": "90.93%",
+    "uptimeWeek": "97.03%",
+    "uptimeMonth": "97.88%",
+    "uptimeYear": "99.64%",
+    "time": 710,
+    "timeDay": 599,
+    "timeWeek": 581,
+    "timeMonth": 632,
+    "timeYear": 715,
     "dailyMinutesDown": {
       "2026-10-01": 425,
       "2026-10-10": 477,
@@ -95,7 +95,7 @@
       "2026-12-12": 35,
       "2026-12-21": 96,
       "2026-12-20": 73,
-      "2026-12-27": 0
+      "2026-12-27": 131
     }
   },
   {
@@ -110,9 +110,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 221,
-    "timeDay": 259,
-    "timeWeek": 238,
-    "timeMonth": 287,
+    "timeDay": 295,
+    "timeWeek": 249,
+    "timeMonth": 289,
     "timeYear": 233,
     "dailyMinutesDown": {}
   }
